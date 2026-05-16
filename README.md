@@ -1,4 +1,4 @@
-# Upload Large EPUB Collections to Google Drive with rclone
+# Upload Large FILE Collections to Google Drive with rclone
 
 Stable solution for uploading thousands of files to Google Drive without browser drag-and-drop.
 
